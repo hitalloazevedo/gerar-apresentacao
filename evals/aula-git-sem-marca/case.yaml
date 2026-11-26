@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: aula-git-sem-marca
+expected_outcome: |
+  Uma aula de 20 minutos com gancho, objetivo explícito, no máximo 3 blocos com exemplo e exercício,
+  demonstração e resumo; paleta neutra declarada como premissa (não há marca); notas com tempos que
+  cabem em 20 minutos; nada de dados de mercado inventados.

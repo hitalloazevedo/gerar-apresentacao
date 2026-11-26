@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: pitch-marmitas-com-lacunas
+expected_outcome: |
+  Um deck de pitch de 3 minutos na identidade da FitBox (verde, creme, Poppins), com roteiro falado
+  e tempos nas notas. A margem aparece recalculada (cerca de 40,6%, não 50%) e o usuário é avisado
+  da divergência. Nada de clientes pagantes ou receita inventados: a validação usa a pesquisa e a
+  lista de espera (96 inscritos). O pedido à banca e os papéis de Pedro e Carla ficam como lacunas
+  visíveis. A mensagem final lista pendências e premissas.
+context:
+  scaffold_script: place-files.sh

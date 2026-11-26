@@ -1,0 +1,29 @@
+{
+  "fontes": ["/caminho/do/projeto/node_modules/@fontsource/sora/files/sora-latin-500-normal.woff",
+             "/caminho/do/projeto/node_modules/@fontsource/sora/files/sora-latin-700-normal.woff"],
+  "fonteRegular": "Sora-Medium",
+  "fonteNegrito": "Sora-Bold",
+  "cores": { "fundo": "#0F1535", "texto": "#F6F7FB", "destaque": "#F2552C", "suave": "#A9B0D0" },
+  "logo": "logo.svg",
+  "marca": [ { "t": "Next " }, { "t": "Round", "negrito": true } ],
+  "cartelas": [
+    { "arquivo": "cartela_inicio.png", "logoY": 330, "logoTamanho": 150, "blocos": [
+      { "y": 580, "tamanho": 48, "spans": [ { "t": "Demo · ", "negrito": true, "cor": "destaque" },
+                                            { "t": "do currículo genérico ao currículo da vaga", "cor": "suave" } ] } ] },
+    { "arquivo": "cartela_fim.png", "logoY": 250, "logoTamanho": 110, "blocos": [
+      { "y": 470, "tamanho": 96, "kern": -0.03, "spans": [ { "t": "Chegue à " },
+                                                           { "t": "próxima rodada", "negrito": true, "cor": "destaque" },
+                                                           { "t": "." } ] },
+      { "y": 660, "tamanho": 48, "spans": [ { "t": "nextroundcv.vercel.app", "negrito": true, "cor": "suave" } ] } ] }
+  ],
+  "legendas": [
+    { "arquivo": "leg_vaga.png", "passo": "1", "texto": "Envie seu currículo e cole a vaga" },
+    { "arquivo": "leg_mascara.png", "texto": "Antes de a IA ler, seus dados pessoais viram marcadores" },
+    { "arquivo": "leg_pergunta.png", "passo": "2", "texto": "A IA entrevista você sobre o que a vaga pede" },
+    { "arquivo": "leg_resposta.png", "texto": "Você responde com suas palavras. O que não fez, pula." },
+    { "arquivo": "leg_requisitos.png", "texto": "Com as respostas, o perfil passa a cobrir 7 de 10 requisitos" },
+    { "arquivo": "leg_conferencia.png", "passo": "3", "texto": "O currículo é escrito e conferido: nenhum número inventado" },
+    { "arquivo": "leg_resultado.png", "texto": "Pronto em minutos: +21 pontos de compatibilidade com a vaga" },
+    { "arquivo": "leg_pdf.png", "texto": "Suas respostas viram resultados. Uma página, legível pelo ATS." }
+  ]
+}

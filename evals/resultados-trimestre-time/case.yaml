@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: resultados-trimestre-time
+expected_outcome: |
+  Uma apresentação de cerca de 10 minutos que começa pela resposta (abaixo da meta de receita,
+  acima em novos clientes, churn e onboarding piores), compara cada número com a meta e com o
+  trimestre anterior, liga o churn ao onboarding só como hipótese e termina num slide de decisões
+  pedidas ao time. Números iguais aos do CSV.
+context:
+  scaffold_script: place-files.sh
